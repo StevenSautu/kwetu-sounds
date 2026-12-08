@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Kwetu Sounds">
+  <rect width="600" height="600" fill="#F5F8FA"/>
+  <rect x="190" y="170" width="220" height="260" rx="18" fill="#FFFFFF" stroke="#1C5D99" stroke-width="16"/>
+  <circle cx="300" cy="300" r="62" fill="#639FAB"/>
+  <circle cx="300" cy="300" r="18" fill="#222222"/>
+</svg>

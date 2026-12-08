@@ -1,0 +1,21 @@
+<IfModule php_module>
+    php_value upload_max_filesize 550M
+    php_value post_max_size 5600M
+    php_value max_input_time 3600
+    php_value max_execution_time 600
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteCond %{THE_REQUEST} \s+(.*/)?index\.php(?:[?\s]) [NC]
+    RewriteRule ^index\.php$ %1 [R=308,L]
+
+    RewriteCond %{THE_REQUEST} \s+(/[^?\s]+)\.php(?:[?\s]) [NC]
+    RewriteRule ^(.+)\.php$ %1 [R=308,L]
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.php -f
+    RewriteRule ^(.+?)/?$ $1.php [L]
+</IfModule>
