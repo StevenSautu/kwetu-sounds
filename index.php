@@ -32,7 +32,6 @@ if (!$artists) {
     $artists = $pdo->query("SELECT * FROM artists WHERE status='active' ORDER BY created_at DESC LIMIT 8")->fetchAll();
 }
 $genres = get_genres();
-$artistCount = (int) $pdo->query("SELECT COUNT(*) FROM artists WHERE status='active'")->fetchColumn();
 $chart = $pdo->query("SELECT * FROM charts WHERE status='published' ORDER BY created_at DESC LIMIT 1")->fetch();
 $chartEntries = [];
 if ($chart) {
@@ -60,11 +59,6 @@ include __DIR__ . '/includes/header.php';
             <div class="hero-actions">
                 <a class="button" href="<?= e(site_url('music.php')) ?>">Explore music <span aria-hidden="true">&rarr;</span></a>
                 <a class="button secondary" href="<?= e(site_url('artists.php')) ?>">Meet the artists</a>
-            </div>
-            <div class="hero-stats" aria-label="Kwetu Sounds library">
-                <div><strong><?= count_published_songs() ?></strong><span>songs</span></div>
-                <div><strong><?= $artistCount ?></strong><span>artists</span></div>
-                <div><strong><?= count($genres) ?></strong><span>genres</span></div>
             </div>
         </div>
         <div class="hero-visual" aria-label="Kwetu Sounds music artwork">

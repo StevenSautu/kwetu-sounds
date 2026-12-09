@@ -77,7 +77,7 @@ $bookings = $stmt->fetchAll();
     <title>Studio bookings | <?= e(setting('site_name')) ?></title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="<?= e(site_url('assets/css/variables.css?v=20261207-1')) ?>">
-    <link rel="stylesheet" href="<?= e(site_url('assets/css/style.css?v=20261207-4')) ?>">
+    <link rel="stylesheet" href="<?= e(site_url('assets/css/style.css?v=20261209-1')) ?>">
 </head>
 <body>
 <div class="admin-shell">
@@ -86,7 +86,8 @@ $bookings = $stmt->fetchAll();
         <a href="<?= e(site_url('admin/index.php')) ?>">Dashboard</a>
         <a href="<?= e(site_url('admin/artists.php')) ?>">Artists</a>
         <a href="<?= e(site_url('admin/songs.php')) ?>">Songs</a>
-        <a href="<?= e(site_url('admin/studio.php')) ?>">Studio bookings</a>
+        <a href="<?= e(site_url('admin/reports.php')) ?>">Reports</a>
+        <a href="<?= e(site_url('admin/studio.php')) ?>" aria-current="page">Studio bookings</a>
         <a href="<?= e(site_url('admin/uploads.php')) ?>">Uploads</a>
         <a href="<?= e(site_url('admin/logout.php')) ?>">Logout</a>
     </aside>
